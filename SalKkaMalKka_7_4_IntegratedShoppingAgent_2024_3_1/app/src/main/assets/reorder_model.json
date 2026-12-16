@@ -1,0 +1,22 @@
+{
+  "name": "Instacart Reorder Logistic Regression",
+  "predicts": "probability of an item appearing again in the next grocery order",
+  "feature_order": [
+    "f_count",
+    "f_rate",
+    "f_recency"
+  ],
+  "normalization": {
+    "f_count": "min(purchase_count,30)/30",
+    "f_rate": "purchase_count/prior_order_count",
+    "f_recency": "min(orders_since_last,20)/20"
+  },
+  "coef": [
+    2.11046916077905,
+    2.6448435551175487,
+    -3.0852092273893192
+  ],
+  "intercept": -2.206416915987381,
+  "validation_auc": 0.8115451736528911,
+  "validation_average_precision": 0.3707421765944826
+}
