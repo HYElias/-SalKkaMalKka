@@ -1,9 +1,5 @@
-# 앱 플레이 영상
+# 앱 실행 영상
 
-이 폴더에 `SalKkaMalKka-demo.mp4`를 업로드하세요. 업로드 후 루트 README의 **앱 실행 영상** 항목에 다음 링크를 넣으면 됩니다.
+[SalKkaMalKka-demo.mp4 재생 또는 다운로드](SalKkaMalKka-demo.mp4)
 
-```markdown
-[▶ 살까말까 앱 플레이 영상 (MP4)](docs/demo/SalKkaMalKka-demo.mp4)
-```
-
-영상이 크다면 GitHub Releases에 업로드하여 링크를 연결할 수 있습니다. API 인증키나 개인 정보가 녹화되지 않았는지 확인하세요.
+영상에는 앱의 주요 화면 및 쇼핑 작업 흐름이 담겨 있습니다. 앱에서 표시하는 가상 가격은 실제 판매가격과 다릅니다.
